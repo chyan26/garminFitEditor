@@ -1,0 +1,12 @@
+# 活動資料可能包含個人資訊
+*.[fF][iI][tT]
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本機編輯器與系統設定
+.vscode/
+.DS_Store
